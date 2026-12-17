@@ -1,0 +1,11 @@
+## Interface: 16001, 16002, 11509
+## Title: Grimoire Buyer
+## Notes: Checks which warlock pet grimoires you have learned and lets you buy all unlearned highest-rank grimoires at a Demon Trainer in one click.
+## Author: Martin
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Misc_Book_06
+## SavedVariablesPerCharacter: GrimoireBuyerDB
+
+Data.lua
+Core.lua
+UI.lua
